@@ -1,0 +1,91 @@
+{
+  "decisions": [
+    {
+      "agent": "product_manager",
+      "decision": "product_spec_created",
+      "rationale": "Manage your income and expenses to achieve your financial goals.",
+      "data": {
+        "features": 8,
+        "user_stories": 8,
+        "must_have": [
+          "Add Income Source",
+          "Add Expense Category",
+          "Set Financial Goals"
+        ]
+      }
+    },
+    {
+      "agent": "architect",
+      "decision": "architecture_created",
+      "rationale": "17 endpoints across 5 files",
+      "data": {
+        "endpoints": 17
+      }
+    },
+    {
+      "agent": "tech_lead",
+      "decision": "constraints_set",
+      "rationale": "The proposed architecture for the Budget Planner project is generally well-structured, adhering to the FastAPI framework and RESTful principles. Howev",
+      "data": {
+        "critical_issues": 2,
+        "auth_endpoints": 9,
+        "pagination_required": 3
+      }
+    },
+    {
+      "agent": "qa",
+      "decision": "qa_review_complete",
+      "rationale": "QA score: 75/100",
+      "data": {
+        "score": 75,
+        "blockers": [
+          "No pagination on list endpoints",
+          "Missing endpoints for financial goals progress and budget reset"
+        ]
+      }
+    },
+    {
+      "agent": "security",
+      "decision": "security_review_complete",
+      "rationale": "Security score: 70/100",
+      "data": {
+        "score": 70
+      }
+    },
+    {
+      "agent": "code_review",
+      "decision": "code_review_complete",
+      "rationale": "Maintainability: 65/100",
+      "data": {
+        "maintainability_score": 65
+      }
+    },
+    {
+      "agent": "performance",
+      "decision": "performance_review_complete",
+      "rationale": "Performance score: 65/100",
+      "data": {
+        "score": 65
+      }
+    },
+    {
+      "agent": "frontend_critic",
+      "decision": "frontend_critic_complete",
+      "rationale": "Design score: 67/100",
+      "data": {
+        "score": 67
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "decision": "pipeline_complete",
+      "rationale": "V6 score: 68/100",
+      "data": {
+        "total_time": 232.88,
+        "can_export": true
+      }
+    }
+  ],
+  "conflicts": [],
+  "shared_context_keys": []
+}
